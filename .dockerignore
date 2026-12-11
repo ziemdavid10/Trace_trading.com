@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.htaccess
+_headers
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
